@@ -82,6 +82,14 @@ current:
     years: "2026–"
     topic: "Microlensing by stellar fields, data analysis, GW lensing astrophysics."
 
+  - name: "Juan Urrutia"
+    photo: "juan-urrutia.jpg"
+    url: "https://inspirehep.net/authors/2049477"
+    stage: postdoc
+    role: "Affiliated postdoctoral researcher"
+    years: "2026–"
+    topic: "Dark matter, lensing, supermassive black hole astrophysics, low-frequency GWs."
+
   - name: "Daniel Ballard"
     # INSPIRE rather than his own site (dan-ballard.com), at the owner's
     # instruction: the group links to INSPIRE records, and the exception here
@@ -92,18 +100,8 @@ current:
     role: "Affiliated postdoctoral researcher"
     years: "2026–"
     incoming: true
-    starts: "November 2026"
+    starts: "December 2026"
     topic: "Strong-lens modelling, dark-matter substructure, multi-plane lensing and cosmography."
-
-  - name: "Juan Urrutia"
-    photo: "juan-urrutia.jpg"
-    url: "https://inspirehep.net/authors/2049477"
-    stage: postdoc
-    role: "Affiliated postdoctoral researcher"
-    years: "2026–"
-    incoming: true
-    starts: "November 2026"
-    topic: "Dark matter, lensing, supermassive black hole astrophysics, low-frequency GWs."
 
   # Students: those who have started first, then those still to arrive
   # (owner, 2026-10-03).
@@ -121,8 +119,6 @@ current:
     stage: phd
     role: "PhD student"
     years: "2026–"
-    incoming: true
-    starts: "November 2026"
     topic: "Tests of gravitational-wave propagation."
 
   - name: "Pablo Vega del Castillo"
