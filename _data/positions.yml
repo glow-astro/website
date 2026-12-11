@@ -28,3 +28,56 @@
 #
 # Empty is the normal state. The Join page says so rather than showing an
 # empty section.
+
+# The project's first GLOW-funded call, posted on the IFT calls portal, which
+# is where applications go. The text follows the IFT call. Delete this entry
+# once the positions are filled: review starts after the deadline and runs
+# until then, so the deadline alone does not close it.
+- id: postdocs-2027
+  title: "Gravitational waves and wave-optics lensing"
+  kind: "Postdoctoral researcher"
+  term: "two years, extendable to a third"
+  deadline: "15 January 2027"
+  button: "Postdoctoral positions in gravitational waves and wave-optics lensing"
+  profile: >-
+    IFT UAM-CSIC invites applications for one or two postdoctoral positions
+    funded by GLOW, to start no later than fall 2027. Previous experience in
+    gravitational lensing is desirable but not required.
+  details: |-
+    <p>
+      Candidates are sought in either of two research directions:
+    </p>
+    <ul>
+      <li><strong>Gravitational-wave data analysis</strong>, including
+        searches, parameter estimation, machine learning or population
+        inference.</li>
+      <li><strong>Wave-optics lensing</strong>, including theoretical or
+        computational developments, dispersive wave propagation or
+        applications to fast radio bursts.</li>
+    </ul>
+    <p>
+      Experience in related fields is also valued: gravitational-wave
+      astrophysics, radio astronomy, gravitational lensing, waveform modeling,
+      scientific computing, dark matter, modified gravity or strong-field
+      gravity. Outstanding candidates interested in other directions within
+      the scope of GLOW will also be considered.
+    </p>
+    <p>
+      Positions are offered at the junior (Doctor FC4) or senior (Doctor FC3)
+      level of the CSIC salary scale, depending on experience. Candidates
+      should hold a PhD in physics, astronomy or a related discipline by the
+      start date.
+    </p>
+    <p>
+      Apply through the
+      <a href="https://calls.ift.uam-csic.es/convocatoria/Njg=" rel="noopener">IFT
+      application portal</a>, indicating "cosmology" as the field of interest,
+      with a motivation letter, a CV and publication list, and a research
+      statement of up to three pages. Three recommendation letters should
+      arrive by the deadline. The portal lists what the research statement
+      should include.
+    </p>
+    <p>
+      Questions, including on salary, are welcome at
+      <a href="mailto:miguel.zumalacarregui@csic.es">miguel.zumalacarregui@csic.es</a>.
+    </p>
