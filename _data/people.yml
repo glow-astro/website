@@ -99,8 +99,6 @@ current:
     stage: postdoc
     role: "Affiliated postdoctoral researcher"
     years: "2026–"
-    incoming: true
-    starts: "December 2026"
     topic: "Strong-lens modelling, dark-matter substructure, multi-plane lensing and cosmography."
 
   # Students: those who have started first, then those still to arrive
