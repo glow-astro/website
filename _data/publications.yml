@@ -314,6 +314,17 @@ talks:
   # the kind of talk: "invited", "plenary" and "recorded webinar" were dropped
   # on 2026-08-28 as noise on a project page, the recording being evident from
   # the link. That information lives in the CV, which is where it counts.
+  # Workshop, title and day (Wednesday 16 December 2026, 9:00) from the event
+  # page and its timetable,
+  # https://eventos.ucm.es/156263/detail/madrid-winter-workshop-on-gravitational-physics-2026.html
+  - title: "Gravitational-wave lensing beyond general relativity: birefringence, dispersion and blocking"
+    event: "Madrid Winter Workshop on Gravitational Physics"
+    institution: "Universidad Complutense de Madrid"
+    city: "Madrid"
+    country: "Spain"
+    speakers: ["Miguel Zumalacárregui"]
+    date: 2026-12-16
+
   # Workshop name, as the page heads it, and dates (19-23 October 2026) from
   # https://www.lorentzcenter.nl/multi-messenger-lensing-program.html; title
   # as the owner gave it.
