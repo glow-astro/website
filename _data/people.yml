@@ -60,17 +60,20 @@ current:
     years: "2026–"
     topic: "Wave-optics lensing methods, cosmology & dark energy, GLoW code lead."
 
-  # Then those on the project but paid by another grant. See the note on
-  # `role` in the schema above: the ordering is the point, not decoration.
   - name: "Han-Gil Choi"
+    # At the AEI, Potsdam, as an affiliated postdoc until the grant position
+    # at IFT starts. The IFT postdoc call counts this one among the two at IFT.
     photo: "han-gil-choi.jpg"
     url: "https://inspirehep.net/authors/1852430"
     stage: postdoc
-    role: "Affiliated postdoctoral researcher"
-    location: "based at the AEI, Potsdam"
-    years: "2026–"
+    role: "Postdoctoral researcher"
+    incoming: true
+    starts: "February 2027"
+    years: "2027–"
     topic: "Wave-optics theory and algorithms, tests of dark matter, primordial cosmology."
 
+  # Then those on the project but paid by another grant. See the note on
+  # `role` in the schema above: the ordering is the point, not decoration.
   - name: "Xikai Shan"
     # Faculty page at Tsinghua. Note the URL ends .htm, not .html: the
     # .html form 404s.
